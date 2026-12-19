@@ -9,6 +9,7 @@ RUN apt-get update \
        gcc \
        default-libmysqlclient-dev \
        pkg-config \
+       curl\
     && rm -rf /var/lib/apt/lists/*
 
 # Copy dependency file first
